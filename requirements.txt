@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+oci
+psycopg[binary]
+requests
